@@ -89,7 +89,7 @@ Drone Developer • Full-Stack Developer • AI/ML Enthusiast
 <h2 align="center">📫 Connect With Me</h2>
 
 <p align="center">
-<a href="https://www.linkedin.com/in/bharani-dharan-1a6318316">
+<a href="https://www.linkedin.com/in/bharanidharanv26/">
 <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 <a href="mailto:bharanidharan.28csa@licet.ac.in">
